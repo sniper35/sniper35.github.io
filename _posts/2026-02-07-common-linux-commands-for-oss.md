@@ -5,28 +5,11 @@ date: 2026-02-07 10:14:00-0400
 description: common linux commands when doing oss development
 tags: infra tools oss
 categories: ai-infra
-giscus_comments: true
+giscus_comments: false
 related_posts: false
 toc:
   sidebar: left
 ---
-
-This post shows how to add a table of contents as a sidebar.
-
-## Adding a Table of Contents
-
-To add a table of contents to a post as a sidebar, simply add
-
-```yml
-toc:
-  sidebar: left
-```
-
-to the front matter of the post. The table of contents will be automatically generated from the headings in the post. If you wish to display the sidebar to the right, simply change `left` to `right`.
-
-### Setup remote origin/upstream
-
-Jean shorts raw denim Vice normcore, art party High Life PBR skateboard stumptown vinyl kitsch. Four loko meh 8-bit, tousled banh mi tilde forage Schlitz dreamcatcher twee 3 wolf moon. Chambray asymmetrical paleo salvia, sartorial umami four loko master cleanse drinking vinegar brunch. <a href="https://www.pinterest.com">Pinterest</a> DIY authentic Schlitz, hoodie Intelligentsia butcher trust fund brunch shabby chic Kickstarter forage flexitarian. Direct trade <a href="https://en.wikipedia.org/wiki/Cold-pressed_juice">cold-pressed</a> meggings stumptown plaid, pop-up taxidermy. Hoodie XOXO fingerstache scenester Echo Park. Plaid ugh Wes Anderson, freegan pug selvage fanny pack leggings pickled food truck DIY irony Banksy.
 
 ### sync files
 
@@ -94,7 +77,7 @@ pgrep -af command
 
 - -a — “show arguments”
 - -f — “full command line match”
-  To find the PID for the running process `java -Xmx2g -jar fis-transaction-adapter.jar`, singly use `pgrep fis-transaction-adapter` will not match but `pgrep -f fis-transaction-adapter` will match and find the PID.
+  To find the PID for the running process `java -Xmx2g -jar metrics-collector-agent.jar`, singly use `pgrep metrics-collector-agent` will not match but `pgrep -f metrics-collector-agent` will match and find the PID.
 
 2. inspect
 
@@ -132,7 +115,7 @@ The output will look like:
 ```
 
 commit a535897b3c744974152eedf9cdfd48c3c85dcc2a
-Author: sniper35 <dongw2019@gmail.com>
+Author: sniper35 <dev@example.com>
 Date: Sat Feb 7 09:06:14 2026 +0000
 
     test scripts
@@ -163,23 +146,5 @@ A examples/diffusion_router/bench_router.py
 A examples/diffusion_router/compare_router_vs_no_router.py
 A examples/diffusion_router/run_router_vs_no_router_matrix.py
 (END)
-
-```
-
-### Lambda Cloud File System Persistence
-
-{:data-toc-text="Customizing"}
-
-If you want to learn more about how to customize the table of contents of your sidebar, you can check the [bootstrap-toc](https://afeld.github.io/bootstrap-toc/) documentation. Notice that you can even customize the text of the heading that will be displayed on the sidebar.
-
-### Example of Sub-Heading 2
-
-Jean shorts raw denim Vice normcore, art party High Life PBR skateboard stumptown vinyl kitsch. Four loko meh 8-bit, tousled banh mi tilde forage Schlitz dreamcatcher twee 3 wolf moon. Chambray asymmetrical paleo salvia, sartorial umami four loko master cleanse drinking vinegar brunch. <a href="https://www.pinterest.com">Pinterest</a> DIY authentic Schlitz, hoodie Intelligentsia butcher trust fund brunch shabby chic Kickstarter forage flexitarian. Direct trade <a href="https://en.wikipedia.org/wiki/Cold-pressed_juice">cold-pressed</a> meggings stumptown plaid, pop-up taxidermy. Hoodie XOXO fingerstache scenester Echo Park. Plaid ugh Wes Anderson, freegan pug selvage fanny pack leggings pickled food truck DIY irony Banksy.
-
-### Example of another Sub-Heading 2
-
-Jean shorts raw denim Vice normcore, art party High Life PBR skateboard stumptown vinyl kitsch. Four loko meh 8-bit, tousled banh mi tilde forage Schlitz dreamcatcher twee 3 wolf moon. Chambray asymmetrical paleo salvia, sartorial umami four loko master cleanse drinking vinegar brunch. <a href="https://www.pinterest.com">Pinterest</a> DIY authentic Schlitz, hoodie Intelligentsia butcher trust fund brunch shabby chic Kickstarter forage flexitarian. Direct trade <a href="https://en.wikipedia.org/wiki/Cold-pressed_juice">cold-pressed</a> meggings stumptown plaid, pop-up taxidermy. Hoodie XOXO fingerstache scenester Echo Park. Plaid ugh Wes Anderson, freegan pug selvage fanny pack leggings pickled food truck DIY irony Banksy.
-
-```
 
 ```

@@ -1,14 +1,12 @@
 github_users:
   - sniper35
-  - dwang-dw
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - vllm-project/vllm
+  - OpenRLHF/OpenRLHF
+  - huggingface/transformers
+  - vllm-project/vllm-omni
+  - linkedin/Liger-Kernel
+  - sniper35/vllm-issue-tracker

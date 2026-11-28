@@ -1,11 +1,11 @@
 ---
 layout: post
 title: Create FS for a new region in Lambda Cloud
-date: 2026-02-07 10:14:00-0400
+date: 2026-02-24 10:14:00-0400
 description: create FS for a new lambda region
 tags: infra tools oss cloud GPU
 categories: ai-infra
-giscus_comments: true
+giscus_comments: false
 related_posts: false
 toc:
   sidebar: left
@@ -19,18 +19,18 @@ This post shows the workflow to setup a new FS for a new region so we can reuse 
 bash /lambda/nfs/dev-env/setup/bootstrap.sh && source ~/.bashrc
 ```
 
-## Set up a fS step by step
+## Set up an FS step by step
 
 ### edit env.config
 
-edit env.config to ajust `LAMBDA_REGION=`
+edit env.config to adjust `LAMBDA_REGION=`
 
 ### copy setup folder to server
 
 from local mac
 
 ```
-scp -r setup ubuntu@209.20.159.10:/lambda/nfs/dev-env/
+scp -r setup ubuntu@<SERVER_IP>:/lambda/nfs/dev-env/
 ```
 
 ### copy ssh keys
@@ -50,7 +50,7 @@ chmod 644 /lambda/nfs/dev-env/home/.ssh/id_ed25519.pub
 ### add git signer
 
 ```
-echo "dongw2019@gmail.com $(cat /lambda/nfs/dev-env/home/.ssh/id_ed25519.pub)" > /lambda/nfs/dev-env/home/.ssh/allowed_signers
+echo "<YOUR_EMAIL> $(cat /lambda/nfs/dev-env/home/.ssh/id_ed25519.pub)" > /lambda/nfs/dev-env/home/.ssh/allowed_signers
 ```
 
 ### add HF token

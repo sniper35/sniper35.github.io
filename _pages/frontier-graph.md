@@ -4,7 +4,7 @@ title: frontier graph
 permalink: /frontier-graph/
 description: One point per researcher at OpenAI, Anthropic and Meta Superintelligence Labs, connected by co-authored work. Click a person to see their collaborators and the shared papers; click a lab to highlight it.
 nav: true
-nav_order: 8
+nav_order: 3
 ---
 
 <div style="margin:0 -1rem;">
