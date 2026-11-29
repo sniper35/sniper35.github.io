@@ -30,7 +30,29 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/frontier-graph/";
           },
-        },{id: "post-create-fs-for-a-new-region-in-lambda-cloud",
+        },{id: "post-the-harness-cliff",
+        
+          title: "The Harness Cliff",
+        
+        description: "Why an external geometry oracle took an engineering agent from 0% to 93%, while critics, self-tests, blind recomputation, and seven other harness tricks moved a 29-task benchmark by 0.00.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/the-harness-cliff/";
+          
+        },
+      },{id: "post-my-quot-sciatica-quot-was-a-tumor-the-whole-time",
+        
+          title: "My &quot;sciatica&quot; was a tumor the whole time",
+        
+        description: "3 years of leg pain, an epidural shot on the calendar, and how dumping my records into Claude got me the 3T MRI that found a tumor.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/3t-mri-found-my-spinal-tumor/";
+          
+        },
+      },{id: "post-create-fs-for-a-new-region-in-lambda-cloud",
         
           title: "Create FS for a new region in Lambda Cloud",
         
