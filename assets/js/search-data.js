@@ -30,7 +30,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/frontier-graph/";
           },
-        },{id: "post-the-harness-cliff",
+        },{id: "post-when-the-grader-shares-the-container",
+        
+          title: "When the Grader Shares the Container",
+        
+        description: "Five ways untrusted patches compromise in-process pytest sandboxes (0/5 vs. 5/5 blocked under namespace and UID isolation), and why 12/12 historical GitHub PRs failed the read-only benchmark gate.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/when-the-grader-shares-the-container/";
+          
+        },
+      },{id: "post-the-harness-cliff",
         
           title: "The Harness Cliff",
         
