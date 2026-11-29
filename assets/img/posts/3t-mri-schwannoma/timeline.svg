@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="900" height="640" rx="14" fill="#fbfaf7" stroke="#e4e0d6"/>
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#1f2328">From "sciatica" to schwannoma: 34 months</text>
+  <text x="40" y="68" font-size="13" fill="#57606a">Every date below comes from my medical records or my Claude conversation history.</text>
+
+  <!-- spine -->
+  <line x1="150" y1="100" x2="150" y2="610" stroke="#c9c3b5" stroke-width="3"/>
+
+  <!-- phase bands -->
+  <rect x="160" y="92" width="700" height="292" rx="8" fill="#f3efe6"/>
+  <text x="845" y="112" font-size="11" text-anchor="end" fill="#8a7f6a" font-weight="600">TREATED AS SCIATICA / PIRIFORMIS</text>
+  <rect x="160" y="392" width="700" height="220" rx="8" fill="#e9f3ee"/>
+  <text x="845" y="412" font-size="11" text-anchor="end" fill="#3d7a5a" font-weight="600">ACTUAL DIAGNOSIS AND TREATMENT</text>
+
+  <g font-size="13" fill="#1f2328">
+    <!-- events -->
+    <circle cx="150" cy="120" r="7" fill="#8a7f6a"/>
+    <text x="40" y="124" font-weight="700" fill="#57606a">Dec 2023</text>
+    <text x="180" y="124">Burning pain deep in the left hip and down the left thigh begins</text>
+
+    <circle cx="150" cy="158" r="7" fill="#8a7f6a"/>
+    <text x="40" y="162" font-weight="700" fill="#57606a">Apr 2024</text>
+    <text x="180" y="162">MRI #1 (no contrast): "disc bulge", no stenosis</text>
+
+    <circle cx="150" cy="196" r="7" fill="#8a7f6a"/>
+    <text x="40" y="200" font-weight="700" fill="#57606a">2024–2026</text>
+    <text x="180" y="200">PT (several rounds), chiro, Pilates, massage, acupuncture: no lasting relief</text>
+
+    <circle cx="150" cy="234" r="7" fill="#8a7f6a"/>
+    <text x="40" y="238" font-weight="700" fill="#57606a">Jan 2025</text>
+    <text x="180" y="238">MRI #2, 1.5T with contrast: 1–2 mm bulge, mild left L5-S1 foraminal narrowing</text>
+
+    <circle cx="150" cy="272" r="7" fill="#b8860b"/>
+    <text x="40" y="276" font-weight="700" fill="#57606a">Feb 2025</text>
+    <text x="180" y="276">EMG: <tspan font-weight="700">active</tspan> left L5 denervation, big-toe extensor 4/5 — far worse than the MRI</text>
+
+    <circle cx="150" cy="310" r="7" fill="#8a7f6a"/>
+    <text x="40" y="314" font-weight="700" fill="#57606a">May–Jul 2026</text>
+    <text x="180" y="314">Offered PRF and an epidural steroid injection (ESI); nightly NSAIDs to sleep</text>
+
+    <circle cx="150" cy="352" r="9" fill="#d9480f"/>
+    <text x="40" y="356" font-weight="700" fill="#d9480f">Aug 1, 2026</text>
+    <text x="180" y="350" font-weight="700" fill="#d9480f">Claude: the MRI and EMG don't agree, and the workup is 18 months old.</text>
+    <text x="180" y="368" fill="#d9480f">Get a fresh 3T MRI before (or alongside) the injection.</text>
+
+    <circle cx="150" cy="436" r="9" fill="#2f7d55"/>
+    <text x="40" y="440" font-weight="700" fill="#2f7d55">Sep 2, 2026</text>
+    <text x="180" y="440"><tspan font-weight="700">3T MRI</tspan> (I asked for it): 2.4 cm soft-tissue mass on the exiting left L5 root</text>
+
+    <circle cx="150" cy="476" r="7" fill="#2f7d55"/>
+    <text x="40" y="480" font-weight="700" fill="#57606a">Sep 5, 2026</text>
+    <text x="180" y="480">3T with contrast: 2.5 cm peripherally enhancing peripheral nerve sheath tumor</text>
+
+    <circle cx="150" cy="516" r="9" fill="#2f7d55"/>
+    <text x="40" y="520" font-weight="700" fill="#57606a">Oct 19, 2026</text>
+    <text x="180" y="520">UCSF Parnassus: laminectomy, intradural resection, <tspan font-weight="700">gross total resection</tspan>, L5-S1 fusion</text>
+
+    <circle cx="150" cy="556" r="7" fill="#2f7d55"/>
+    <text x="40" y="560" font-weight="700" fill="#57606a">Oct 23, 2026</text>
+    <text x="180" y="560">Pathology: <tspan font-weight="700">schwannoma (benign)</tspan>; discharged home after 4 nights</text>
+
+    <text x="180" y="596" font-size="12" fill="#57606a">The epidural injection that was on the calendar never happened.</text>
+  </g>
+</svg>
