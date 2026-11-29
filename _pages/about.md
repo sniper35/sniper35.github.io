@@ -42,4 +42,9 @@ I have 6.5+ years of experience building production distributed systems and hold
   - [Transformers#43068](https://github.com/huggingface/transformers/pull/43068) **(Merged)** caps Qwen2.5-Omni generation length in the DiT.
   - [Liger-Kernel#1695](https://github.com/linkedin/Liger-Kernel/pull/1695) **(Open)** computes the TVD kernel in fp32 for bf16 inputs.
 
+## Selected projects
+
+- **[rlvr-sandbox-guard](https://github.com/sniper35/rlvr-sandbox-guard)**: Namespace- and UID-isolated container adjudication and a 5-vector Docker reward-hacking red-team suite for RLVR coding environments, plus a post-mortem on why historical GitHub PRs saturate under read-only inspection.
+- **[The Harness Cliff](/blog/2026/the-harness-cliff/)**: Controlled 29-task ablations on _Physical Engineering's Last Exam_ showing an external geometry and clash oracle lifts 3D MEP routing from 0.000 to 0.925-0.934 while ten non-oracle harness heuristics produce a null table.
+
 See the [repositories](/repositories/) page for the projects, the [blog](/blog/) for engineering notes, and the [frontier graph](/frontier-graph/) for an interactive map of researchers at frontier labs.

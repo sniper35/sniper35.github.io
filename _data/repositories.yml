@@ -9,4 +9,5 @@ github_repos:
   - huggingface/transformers
   - vllm-project/vllm-omni
   - linkedin/Liger-Kernel
+  - sniper35/rlvr-sandbox-guard
   - sniper35/vllm-issue-tracker
